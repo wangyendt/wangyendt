@@ -34,8 +34,8 @@
   <a href="https://pypi.org/project/pywayne/">
     <img alt="PyPI" src="https://img.shields.io/pypi/v/pywayne?style=flat-square&logo=pypi&logoColor=white&label=pywayne&color=3775A9" />
   </a>
-  <a href="https://www.npmjs.com/package/@wang121ye/skillmanager">
-    <img alt="npm" src="https://img.shields.io/npm/v/%40wang121ye%2Fskillmanager?style=flat-square&logo=npm&label=skillmanager&color=CB3837" />
+  <a href="https://www.npmjs.com/package/@wang121ye/skilltruck">
+    <img alt="npm" src="https://img.shields.io/npm/v/%40wang121ye%2Fskilltruck?style=flat-square&logo=npm&label=skilltruck&color=CB3837" />
   </a>
   <img alt="views" src="https://komarev.com/ghpvc/?username=wangyendt&style=flat-square&color=F7A91F&label=Profile+Views" />
 </div>
@@ -128,7 +128,7 @@ I build algorithms for AR glasses & wearables — and the toolchains that ship t
 
 | Project | Description | |
 | --- | --- | --- |
-| **[skillmanager](https://github.com/wangyendt/skillmanager)** | 跨平台 Agent Skills 管理器:官方/三方/自研源统一安装更新,带 Web UI · `npm i -g @wang121ye/skillmanager` | ![stars](https://img.shields.io/github/stars/wangyendt/skillmanager?style=flat-square&color=F7A91F) |
+| **[skilltruck](https://github.com/wangyendt/skilltruck)** | 跨平台 Agent Skills 管理器:官方/三方/自研源统一安装更新,带 Web UI · `npm i -g @wang121ye/skilltruck` | ![stars](https://img.shields.io/github/stars/wangyendt/skilltruck?style=flat-square&color=F7A91F) |
 | **[wayne-skills](https://github.com/wangyendt/wayne-skills)** | Source-aligned 的 `SKILL.md` 工作流集:skill 路径与源码模块一一对应 | ![stars](https://img.shields.io/github/stars/wangyendt/wayne-skills?style=flat-square&color=F7A91F) |
 | **[wayne-mcp-servers](https://github.com/wangyendt/wayne-mcp-servers)** | 自研 MCP (Model Context Protocol) servers | ![stars](https://img.shields.io/github/stars/wangyendt/wayne-mcp-servers?style=flat-square&color=F7A91F) |
 | **[lark-feishu-codex-listener](https://github.com/wangyendt/lark-feishu-codex-listener)** | 监听飞书群聊,用 Codex SDK 自动回复的 Agent Bot | ![stars](https://img.shields.io/github/stars/wangyendt/lark-feishu-codex-listener?style=flat-square&color=F7A91F) |
@@ -159,7 +159,7 @@ I build algorithms for AR glasses & wearables — and the toolchains that ship t
 ```mermaid
 flowchart LR
   subgraph AGENT["🤖 Agent Layer"]
-    SM["skillmanager<br/>(npm CLI + Web UI)"]
+    SM["skilltruck<br/>(npm CLI + Web UI)"]
     WS["wayne-skills<br/>(SKILL.md pack)"]
     MCP["wayne-mcp-servers"]
   end
@@ -197,15 +197,15 @@ pip install -U pywayne
 python -c "import pywayne; print('pywayne OK')"
 ```
 
-### skillmanager — Agent Skills 管理
+### skilltruck — Agent Skills 管理
 
 ```bash
-npm i -g @wang121ye/skillmanager@latest
+npm i -g @wang121ye/skilltruck@latest
 
-skillmanager install                 # 交互式安装 skills + 同步 AGENTS.md
-skillmanager webui --profile laptop  # Web UI 选择并保存 profile
-skillmanager source add https://github.com/wangyendt/wayne-skills.git
-skillmanager update
+skilltruck install                 # 交互式安装 skills + 同步 AGENTS.md
+skilltruck webui --profile laptop  # Web UI 选择并保存 profile
+skilltruck source add https://github.com/wangyendt/wayne-skills.git
+skilltruck update
 ```
 
 ### gettool — C++ 工具/三方库拉取(cpp_tools 后端)
